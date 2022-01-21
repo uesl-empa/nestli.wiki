@@ -1,7 +1,7 @@
 ## Main Interface
 Controls the hole simulation process from initialization to result gathering.
 
-# Methods
+### Methods
 `init()`
 - initializes the interface itself
 
@@ -17,7 +17,7 @@ Controls the hole simulation process from initialization to result gathering.
 ## Input loader
 Loads and validates the input.
 
-# Methods
+### Methods
 ...
 
 ## Simulator template
