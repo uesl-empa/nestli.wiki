@@ -1,5 +1,5 @@
 ## Main Interface
-Controls the hole simulation process from initialization to result gathering.
+Controls the whole simulation process from initialization to result gathering.
 
 ### Methods
 `init()`
