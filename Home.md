@@ -22,3 +22,8 @@ DTpy is a co-simulation environment for benchmarking the performance of BACS (bu
 For an overview click [[here|Class structure]]
 
 ## Open Questions
+* Which FMU library?
+* What format/filetype for mapping to connect inputs?
+* What format/filetype for general config / file inputs?
+* Dependency control?
+* What kind of simulators do we provide?
