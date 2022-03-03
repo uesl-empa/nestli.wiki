@@ -10,17 +10,10 @@ DTpy is a co-simulation environment for benchmarking the performance of BACS (bu
 ## Dependencies
 * Mosaik
 * fmpy
+* Energyplus (Currently version 9.3)
 
 
-## Mosaik workflow
-1. instantiate world
-2. instantiate simulators
-3. connect signals between simulators
-4. run world
 
 ## Class structure
 For an overview click [[here|Class structure]]
 
-## Open Questions
-* What format/filetype for mapping to connect inputs?
-* What format/filetype for general config / file inputs?
